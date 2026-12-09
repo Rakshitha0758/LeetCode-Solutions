@@ -5,3 +5,19 @@
 -> This repository serves as a record of my problem-solving journey, consistent practice, and progress in Data Structures and Algorithms.
 
 One problem at a time. Always learning, always improving.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0242-valid-anagram](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0242-valid-anagram](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0242-valid-anagram](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+<!---LeetCode Topics End-->
