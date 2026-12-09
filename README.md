@@ -11,13 +11,27 @@ One problem at a time. Always learning, always improving.
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0126-word-ladder-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0126-word-ladder-ii/) | Hard |
 | [0242-valid-anagram](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0126-word-ladder-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0126-word-ladder-ii/) | Hard |
 | [0242-valid-anagram](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0126-word-ladder-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0126-word-ladder-ii/) | Hard |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0126-word-ladder-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0126-word-ladder-ii/) | Hard |
+## Bidirectional Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0126-word-ladder-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0126-word-ladder-ii/) | Hard |
 <!---LeetCode Topics End-->
