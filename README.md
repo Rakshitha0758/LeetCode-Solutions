@@ -25,6 +25,7 @@ One problem at a time. Always learning, always improving.
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0090-subsets-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0126-word-ladder-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0126-word-ladder-ii/) | Hard |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -50,4 +51,12 @@ One problem at a time. Always learning, always improving.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0090-subsets-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0090-subsets-ii/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0090-subsets-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0090-subsets-ii/) | Medium |
 <!---LeetCode Topics End-->
