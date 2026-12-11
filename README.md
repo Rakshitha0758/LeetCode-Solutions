@@ -55,8 +55,13 @@ One problem at a time. Always learning, always improving.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0090-subsets-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0090-subsets-ii/) | Medium |
+| [0540-single-element-in-a-sorted-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0090-subsets-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0090-subsets-ii/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0540-single-element-in-a-sorted-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 <!---LeetCode Topics End-->
