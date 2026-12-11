@@ -38,6 +38,7 @@ One problem at a time. Always learning, always improving.
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0145-binary-tree-postorder-traversal](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
@@ -54,6 +55,7 @@ One problem at a time. Always learning, always improving.
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0090-subsets-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 ## Bit Manipulation
@@ -64,4 +66,16 @@ One problem at a time. Always learning, always improving.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0540-single-element-in-a-sorted-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
 <!---LeetCode Topics End-->
