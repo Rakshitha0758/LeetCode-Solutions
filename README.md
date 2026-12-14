@@ -32,6 +32,7 @@ One problem at a time. Always learning, always improving.
 | ------- | ------- |
 | [0126-word-ladder-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0126-word-ladder-ii/) | Hard |
 | [0207-course-schedule](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
 ## Bidirectional Search
 | Problem Name | Difficulty |
@@ -51,6 +52,7 @@ One problem at a time. Always learning, always improving.
 | ------- | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0207-course-schedule](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -90,6 +92,7 @@ One problem at a time. Always learning, always improving.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
 ## Graph Coloring
 | Problem Name | Difficulty |
@@ -103,6 +106,7 @@ One problem at a time. Always learning, always improving.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0210-course-schedule-ii/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
