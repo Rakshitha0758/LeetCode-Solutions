@@ -34,6 +34,7 @@ One problem at a time. Always learning, always improving.
 | [0207-course-schedule](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 ## Bidirectional Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -54,6 +55,7 @@ One problem at a time. Always learning, always improving.
 | [0207-course-schedule](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -94,6 +96,7 @@ One problem at a time. Always learning, always improving.
 | [0207-course-schedule](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 ## Graph Coloring
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -107,8 +110,17 @@ One problem at a time. Always learning, always improving.
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0210-course-schedule-ii/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
+## Kosaraju's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
+## Tarjan's SCC Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 <!---LeetCode Topics End-->
