@@ -1,25 +1,37 @@
+//BFS SOLUTION USING REVERSED GRAPH
 class Solution {
-    public boolean dfs(int node, int[][] graph, int[] state){
-        if(state[node] == 1) return false; // 1->unsafe
-        if(state[node] == 2) return true; // 2-> safe
-        state[node] = 1;
-        for(int neighbours : graph[node]){
-            if(!dfs(neighbours,graph,state)){
-                return false;
-            }
-        }
-        state[node] = 2;
-        return true;
-    }
     public List<Integer> eventualSafeNodes(int[][] graph) {
         int v = graph.length;
-        int[] state = new int[v];
-        List<Integer> ans = new ArrayList<>();
+        List<List<Integer>> adjrev = new ArrayList<>();
+        int[] indegree = new int[v];
         for(int i=0; i<v; i++){
-            if(dfs(i,graph,state)){
-                ans.add(i);
+            adjrev.add(new ArrayList<>());
+        }
+        for(int i=0; i<v; i++){
+            for(int neighbour : graph[i]){
+                adjrev.get(neighbour).add(i);
+                indegree[i]++;
             }
         }
-        return ans;
+        Queue<Integer> q = new LinkedList<>();
+        List<Integer> safeNodes = new ArrayList<>();
+        for(int i=0; i<v; i++){
+            if(indegree[i] == 0){
+                q.add(i);
+            }
+        }
+        while(!q.isEmpty()){
+            int node = q.peek();
+            q.remove();
+            safeNodes.add(node);
+            for(int it : adjrev.get(node)){
+                indegree[it]--;
+                if(indegree[it] == 0){
+                    q.add(it);
+                }
+            }
+        }
+        Collections.sort(safeNodes);
+        return safeNodes;
     }
 }
