@@ -1,37 +1,25 @@
-
 class Solution {
-
-    public boolean dfs(int node, int[][] graph, int[] state) {
-
-        if (state[node] == 1) return false;
-        if (state[node] == 2) return true;
-
-        state[node] = 1; // Assume unsafe while exploring
-
-        for (int neighbour : graph[node]) {
-            if (!dfs(neighbour, graph, state)) {
+    public boolean dfs(int node, int[][] graph, int[] state){
+        if(state[node] == 1) return false; // 1->unsafe
+        if(state[node] == 2) return true; // 2-> safe
+        state[node] = 1;
+        for(int neighbours : graph[node]){
+            if(!dfs(neighbours,graph,state)){
                 return false;
             }
         }
-
-        state[node] = 2; // All neighbours are safe
+        state[node] = 2;
         return true;
     }
-
     public List<Integer> eventualSafeNodes(int[][] graph) {
-
-        int n = graph.length;
-        int[] state = new int[n];
-
+        int v = graph.length;
+        int[] state = new int[v];
         List<Integer> ans = new ArrayList<>();
-
-        for (int i = 0; i < n; i++) {
-            if (dfs(i, graph, state)) {
+        for(int i=0; i<v; i++){
+            if(dfs(i,graph,state)){
                 ans.add(i);
             }
         }
-
         return ans;
     }
 }
-
