@@ -69,6 +69,7 @@ One problem at a time. Always learning, always improving.
 | [0090-subsets-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0189-rotate-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
+| [0485-max-consecutive-ones](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
