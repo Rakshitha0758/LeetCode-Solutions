@@ -65,6 +65,7 @@ One problem at a time. Always learning, always improving.
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0090-subsets-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0090-subsets-ii/) | Medium |
+| [0189-rotate-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -78,6 +79,7 @@ One problem at a time. Always learning, always improving.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0189-rotate-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -123,4 +125,8 @@ One problem at a time. Always learning, always improving.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0802-find-eventual-safe-states](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0189-rotate-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 <!---LeetCode Topics End-->
