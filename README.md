@@ -13,6 +13,7 @@ One problem at a time. Always learning, always improving.
 | ------- | ------- |
 | [0126-word-ladder-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0126-word-ladder-ii/) | Hard |
 | [0242-valid-anagram](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -22,6 +23,7 @@ One problem at a time. Always learning, always improving.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -66,14 +68,17 @@ One problem at a time. Always learning, always improving.
 | [0042-trapping-rain-water](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0090-subsets-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0189-rotate-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
+| [0268-missing-number](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0090-subsets-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0090-subsets-ii/) | Medium |
+| [0268-missing-number](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -129,4 +134,5 @@ One problem at a time. Always learning, always improving.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
+| [0268-missing-number](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
