@@ -37,6 +37,7 @@ One problem at a time. Always learning, always improving.
 | [0210-course-schedule-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
+| [1091-shortest-path-in-binary-matrix](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 ## Bidirectional Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -71,6 +72,7 @@ One problem at a time. Always learning, always improving.
 | [0268-missing-number](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
+| [1091-shortest-path-in-binary-matrix](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -136,4 +138,8 @@ One problem at a time. Always learning, always improving.
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1091-shortest-path-in-binary-matrix](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 <!---LeetCode Topics End-->
