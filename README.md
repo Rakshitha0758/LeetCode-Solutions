@@ -36,6 +36,7 @@ One problem at a time. Always learning, always improving.
 | [0207-course-schedule](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
@@ -59,6 +60,7 @@ One problem at a time. Always learning, always improving.
 | [0207-course-schedule](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Binary Tree
@@ -96,6 +98,7 @@ One problem at a time. Always learning, always improving.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -111,6 +114,7 @@ One problem at a time. Always learning, always improving.
 | [0207-course-schedule](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 ## Graph Coloring
 | Problem Name | Difficulty |
@@ -151,9 +155,14 @@ One problem at a time. Always learning, always improving.
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1631-path-with-minimum-effort](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 <!---LeetCode Topics End-->
