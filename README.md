@@ -82,6 +82,7 @@ One problem at a time. Always learning, always improving.
 | [0540-single-element-in-a-sorted-array](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [1854-maximum-population-year](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/1854-maximum-population-year/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -200,4 +201,12 @@ One problem at a time. Always learning, always improving.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1854-maximum-population-year](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/1854-maximum-population-year/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1854-maximum-population-year](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/1854-maximum-population-year/) | Easy |
 <!---LeetCode Topics End-->
