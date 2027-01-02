@@ -15,11 +15,13 @@ One problem at a time. Always learning, always improving.
 | [0242-valid-anagram](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0126-word-ladder-ii](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0126-word-ladder-ii/) | Hard |
 | [0242-valid-anagram](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Rakshitha0758/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
